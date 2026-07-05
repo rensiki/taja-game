@@ -1,0 +1,15 @@
+/workspaces/taja-game/WordRushGame/obj/Debug/net10.0/temp.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/taja-game/WordRushGame/obj/Debug/net10.0/temp.AssemblyInfoInputs.cache
+/workspaces/taja-game/WordRushGame/obj/Debug/net10.0/temp.AssemblyInfo.cs
+/workspaces/taja-game/WordRushGame/obj/Debug/net10.0/temp.csproj.CoreCompileInputs.cache
+/workspaces/taja-game/WordRushGame/obj/Debug/net10.0/temp.sourcelink.json
+/workspaces/taja-game/WordRushGame/bin/Debug/net10.0/temp
+/workspaces/taja-game/WordRushGame/bin/Debug/net10.0/temp.deps.json
+/workspaces/taja-game/WordRushGame/bin/Debug/net10.0/temp.runtimeconfig.json
+/workspaces/taja-game/WordRushGame/bin/Debug/net10.0/temp.dll
+/workspaces/taja-game/WordRushGame/bin/Debug/net10.0/temp.pdb
+/workspaces/taja-game/WordRushGame/obj/Debug/net10.0/temp.dll
+/workspaces/taja-game/WordRushGame/obj/Debug/net10.0/refint/temp.dll
+/workspaces/taja-game/WordRushGame/obj/Debug/net10.0/temp.pdb
+/workspaces/taja-game/WordRushGame/obj/Debug/net10.0/temp.genruntimeconfig.cache
+/workspaces/taja-game/WordRushGame/obj/Debug/net10.0/ref/temp.dll
